@@ -5,9 +5,11 @@ Welcome to the IDXBroker-Leads-to-CRMs-API-Calls wiki!
 
 I am sure anyone reading this already knows but...
 
-**Standard Disclaimer: This code is not official IDX Broker code. It does use their API, but in NO WAY is it supported by IDX Broker. DO NOT contact IDX Broker for any support of this code. This alo applies to any CRm in this repo. It does use their API, but in NO WAY is it supported by them. DO NOT contact them for any support of this code.**
+**Standard Disclaimer: This code is not official IDX Broker code. It does use their API, but in NO WAY is it supported by IDX Broker. DO NOT contact IDX Broker for any support of this code. This alo applies to any CRM in this repo. It does use their API, but in NO WAY is it supported by them. DO NOT contact them for any support of this code.**
 
 The IDX Broker API is a RESTful API with json or xml responses. In these scripts json will always be used for the IDX Broker API calls.
+
+All calls pass the first name, last name, and email of a lead.
 
 When making API calls for data that may be constantly changing rate limits are super important. Popular platforms like IDX Broker or Salesforce or etc.. may have other applications or services attached to the accounts using API calls as well.
 
