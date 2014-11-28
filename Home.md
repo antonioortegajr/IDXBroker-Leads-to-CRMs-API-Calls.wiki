@@ -1,7 +1,6 @@
 Welcome to the IDXBroker-Leads-to-CRMs-API-Calls wiki!
 
-
-# This repo is simple scripts to connect the IDX Broker GET Leads API v1.1.1 call to various CRM services.
+## This repo is simple scripts to connect the IDX Broker GET Leads API v1.1.1 call to various CRM services.
 
 I am sure anyone reading this already knows but...
 
@@ -9,12 +8,17 @@ I am sure anyone reading this already knows but...
 
 The IDX Broker API is a RESTful API with json or xml responses. In these scripts json will always be used for the IDX Broker API calls.
 
-All calls pass the first name, last name, and email of a lead.
+All calls pass the first name, last name, and email of a lead. You can set up more fields if you like.
 
 When making API calls for data that may be constantly changing rate limits are super important. Popular platforms like IDX Broker or Salesforce or etc.. may have other applications or services attached to the accounts using API calls as well.
 
 Many services also have rate limits. You will need to see the official docs for each service connected to find information on rate limits.
 
-This will affect how often you run a script to bring in new leads. I suggest avoiding a "real time" effort and shoot for something a little more realistic like every 15 min or hour. 
+All docs used:
+* [http://middleware.idxbroker.com/docs/api/1.1/index.php](http://middleware.idxbroker.com/docs/api/1.1/index.php)
+*[https://developer.salesforce.com/page/PHP_Toolkit](https://developer.salesforce.com/page/PHP_Toolkit)
+*[http://www.bombbomb.com/api/](http://www.bombbomb.com/api/)
+
+This will affect how often you run a script to bring in new leads. I suggest avoiding a "real time" update effort and shoot for something a little more realistic, like every 15 min or hour. 
 
 Sending leads from IDX Broker is great, but a you might want to update existing leads in both systems as they change. You also may want to add custom fields to a service. Keeping rate limits in mind will keep your scripting from hitting a rate limit.
