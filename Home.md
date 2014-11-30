@@ -18,6 +18,7 @@ All docs used:
 * [http://middleware.idxbroker.com/docs/api/1.1/index.php](http://middleware.idxbroker.com/docs/api/1.1/index.php)
 *[https://developer.salesforce.com/page/PHP_Toolkit](https://developer.salesforce.com/page/PHP_Toolkit)
 *[http://www.bombbomb.com/api/](http://www.bombbomb.com/api/)
+*[https://api.followupboss.com/api-documentation/](https://api.followupboss.com/api-documentation/)
 [https://api.followupboss.com/api-documentation/](https://api.followupboss.com/api-documentation/)
 
 This will affect how often you run a script to bring in new leads. I suggest avoiding a "real time" update effort and shoot for something a little more realistic, like every 15 min or hour. 
