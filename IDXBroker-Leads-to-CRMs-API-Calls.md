@@ -6,7 +6,7 @@ I am sure anyone reading this already knows but...
 
 **Standard Disclaimer: This code is not official IDX Broker code. It does use their API, but in NO WAY is it supported by IDX Broker. DO NOT contact IDX Broker for any support of this code. This alo applies to any CRM in this repo. It does use their API, but in NO WAY is it supported by them. DO NOT contact them for any support of this code.**
 
-The IDX Broker API is a RESTful API with json or xml responses. In these scripts json will always be used for the IDX Broker API calls.
+The IDX Broker API is a RESTful API with json or xml responses. In this repo json will always be used for the IDX Broker API calls.
 
 All calls pass the first name, last name, and email of a lead. You can set up more fields if you like.
 
