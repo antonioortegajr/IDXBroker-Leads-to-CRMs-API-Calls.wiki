@@ -5,4 +5,6 @@ A SOAP call is made using the json response from IDX Broker's API call. This bas
 
 Any custom fields meant for the Lead object will need to be added.
 
+The call used has a add lead limit of 200. I set the foreach loop to stop at 100. Any beyond that are sent to an array for you to do something with.
+
 
