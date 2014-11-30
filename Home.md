@@ -16,7 +16,7 @@ When making API calls for data that may be constantly changing rate limits are s
 
 Many services also have rate limits. You will need to see the official docs for each service connected to find information on rate limits.
 
-All docs used:
+All docs:
 * [http://middleware.idxbroker.com/docs/api/1.1/index.php](http://middleware.idxbroker.com/docs/api/1.1/index.php)
 * [https://developer.salesforce.com/page/PHP_Toolkit](https://developer.salesforce.com/page/PHP_Toolkit)
 * [http://www.bombbomb.com/api/](http://www.bombbomb.com/api/)
