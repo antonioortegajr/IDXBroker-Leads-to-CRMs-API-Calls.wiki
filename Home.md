@@ -14,7 +14,7 @@ All calls pass the first name, last name, and email of a lead. You can set up mo
 
 When making API calls for data that may be constantly changing rate limits are super important. Popular platforms like IDX Broker or Salesforce or etc.. may have other applications or services attached to the accounts using API calls as well.
 
-Many services also have rate limits. You will need to see the official docs for each service connected to find information on rate limits.
+Many services also have rate limits. You will need to see the official docs for each service connected to find information on rate limits. Additionally the examples in this repo add leads to a CRM on at a time. This means an API call for each lead in the IDX Broker return. There may be bulk methods available from a CRM API that would be more efficient.
 
 All docs:
 * [http://middleware.idxbroker.com/docs/api/1.1/index.php](http://middleware.idxbroker.com/docs/api/1.1/index.php)
