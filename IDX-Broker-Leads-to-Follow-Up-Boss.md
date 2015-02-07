@@ -7,3 +7,5 @@ This note below was in the Follow Up Boss example php, but I did not need it in 
 // depending on your system, you may need to specify CA bundle file
 // cURL CA bundle can be downloaded from http://curl.haxx.se/ca/cacert.pem
 //curl_setopt($ch, CURLOPT_CAINFO, '/path/to/ca-bundle.crt');
+
+Remember that both IDX Broker and Contactually have API rate limits. Take those limits and any other applications using the two APIs into consideration.
